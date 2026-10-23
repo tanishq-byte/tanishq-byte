@@ -38,17 +38,55 @@ August 2025 – October 2025
 
 ### 🛠️ Technical Skills
 
-| Area | Technologies |
-|:---|:---|
-| Languages | Python, SQL, Solidity, C, C++, Java |
-| Generative AI & LLMs | RAG, LangChain, LlamaIndex, Vector Databases, Transformers, LoRA, QLoRA |
-| AI Agents & Tools | CrewAI, Hermes Agent, Claude Code |
-| Machine Learning & Computer Vision | PyTorch, TensorFlow, scikit-learn, OpenCV, Vision Transformers, Hugging Face |
-| Data Analysis | Pandas, NumPy, Matplotlib |
-| Blockchain & Web | Ethereum, Smart Contracts, ERC-20, ERC-721, React, Tailwind CSS |
-| Backend & Deployment | FastAPI, Qdrant, Docker, Git, GitHub |
-
-———
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Languages</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=python,c,cpp,java,solidity" alt="Python, C, C++, Java, Solidity" /><br />
+      Python · C · C++ · Java · Solidity · SQL
+    </td>
+    <td align="center" width="50%">
+      <strong>Machine Learning & Computer Vision</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /><br />
+      Hugging Face · Vision Transformers
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Generative AI & LLMs</strong><br /><br />
+      <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /><br />
+      RAG · LlamaIndex · Vector Databases<br />
+      Transformers · LoRA · QLoRA
+    </td>
+    <td align="center">
+      <strong>AI Agents & Tools</strong><br /><br />
+      <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /><br />
+      CrewAI · Hermes Agent · Claude Code
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Data Analysis</strong><br /><br />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /><br />
+      Pandas · NumPy · Matplotlib
+    </td>
+    <td align="center">
+      <strong>Blockchain & Web</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=solidity,react,tailwind" alt="Solidity, React, Tailwind CSS" /><br />
+      Ethereum · Smart Contracts · ERC-20 · ERC-721
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <strong>Backend, Deployment & Tools</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github" alt="FastAPI, Docker, Git, GitHub" /><br />
+      FastAPI · Qdrant · Docker · Git · GitHub
+    </td>
+  </tr>
+</table>
 
 ### 📂 Featured Projects
 
