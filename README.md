@@ -38,55 +38,58 @@ August 2025 – October 2025
 
 ### 🛠️ Technical Skills
 
-<table>
+<table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <strong>Languages</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=python,c,cpp,java,solidity" alt="Python, C, C++, Java, Solidity" /><br />
-      Python · C · C++ · Java · Solidity · SQL
+      <h4>Languages</h4>
+      <img src="https://skillicons.dev/icons?i=python,c,cpp,java,solidity" alt="Languages" />
+      <p>Python · C · C++ · Java · Solidity · SQL</p>
     </td>
     <td align="center" width="50%">
-      <strong>Machine Learning & Computer Vision</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /><br />
-      Hugging Face · Vision Transformers
+      <h4>Machine Learning & Computer Vision</h4>
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="Machine Learning" />
+      <p>Hugging Face · Vision Transformers</p>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <strong>Generative AI & LLMs</strong><br /><br />
+    <td align="center" width="50%">
+      <h4>Generative AI & LLMs</h4>
       <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge" alt="Hugging Face" />
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /><br />
-      RAG · LlamaIndex · Vector Databases<br />
-      Transformers · LoRA · QLoRA
+      <br />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+      <p>RAG · LlamaIndex · Vector Databases<br />Transformers · LoRA · QLoRA</p>
     </td>
-    <td align="center">
-      <strong>AI Agents & Tools</strong><br /><br />
+    <td align="center" width="50%">
+      <h4>AI Agents & Tools</h4>
       <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
-      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /><br />
-      CrewAI · Hermes Agent · Claude Code
+      <br />
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+      <p>CrewAI · Hermes Agent · Claude Code</p>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <strong>Data Analysis</strong><br /><br />
+    <td align="center" width="50%">
+      <h4>Data Analysis</h4>
       <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /><br />
-      Pandas · NumPy · Matplotlib
+      <br />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+      <p>Pandas · NumPy · Matplotlib</p>
     </td>
-    <td align="center">
-      <strong>Blockchain & Web</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=solidity,react,tailwind" alt="Solidity, React, Tailwind CSS" /><br />
-      Ethereum · Smart Contracts · ERC-20 · ERC-721
+    <td align="center" width="50%">
+      <h4>Blockchain & Web</h4>
+      <img src="https://skillicons.dev/icons?i=solidity,react,tailwind" alt="Blockchain and Web" />
+      <p>Ethereum · Smart Contracts<br />ERC-20 · ERC-721</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <strong>Backend, Deployment & Tools</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github" alt="FastAPI, Docker, Git, GitHub" /><br />
-      FastAPI · Qdrant · Docker · Git · GitHub
+      <h4>Backend, Deployment & Tools</h4>
+      <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github" alt="Backend and Tools" />
+      <p>FastAPI · Qdrant · Docker · Git · GitHub</p>
     </td>
   </tr>
 </table>
+
 
 ### 📂 Featured Projects
 
